@@ -1,7 +1,5 @@
 # Tic-Tac-Toe
 
-## English
-
 **Tic-Tac-Toe** is a desktop game written in Python with Pygame. Play locally against another person, challenge the computer, or use the training mode to practise choosing moves.
 
 ## What the game includes
@@ -34,40 +32,6 @@ After installing Python and Pygame, start the game with `python main.py` (or `py
 
 If the game does not start, check that Python and Pygame are installed and that you run `main.py` from the project folder. The setup guides include the installation commands.
 
-## Slovensky
+## License
 
-**Tic-Tac-Toe** sú piškvorky pre počítač napísané v Pythone s knižnicou Pygame. Hrajte lokálne proti ďalšiemu hráčovi, vyzvite počítač alebo si precvičujte výber ťahov v tréningovom režime.
-
-### Čo hra ponúka
-
-- **Veľkosti dosky:** 3×3, 4×4 a 5×5. Vyhráva hráč, ktorý vytvorí súvislú čiaru v riadku, stĺpci alebo diagonále.
-- **Herné režimy:** hráč proti hráčovi; hráč proti počítaču s náročnosťou Easy, Medium, Hard alebo Expert; režimy Chaos; a tréning s AI.
-- **Tréning s AI:** zahrajte ťah a dostanete spätnú väzbu, ak existuje lepšia možnosť.
-- **Prispôsobenie:** mená hráčov, farby symbolov a nastavenie zvuku.
-- **Jazyky:** slovenčina, angličtina a nemčina.
-
-V režimoch Chaos môžu po ťahu nastať náhodné zmeny na hracej ploche.
-
-### Začíname
-
-Vyberte si návod na stiahnutie a spustenie:
-
-- [Slovenský návod na stiahnutie a spustenie](download-and-setup-guide-sk.md)
-- [English download and setup guide](download-and-setup-guide-en.md)
-
-Po nainštalovaní Pythonu a Pygame spustite hru príkazom `python main.py` (alebo podľa systému `python3 main.py`).
-
-### Ako hrať
-
-1. Vyberte herný režim a veľkosť hracej plochy.
-2. Zadajte mená hráčov a vyberte farby, potom spustite hru.
-3. Kliknutím na voľné políčko umiestnite svoj symbol. V hre dvoch hráčov sa hráči striedajú; proti počítaču urobí ďalší ťah AI.
-4. Vytvorte súvislú čiaru svojich symbolov a vyhrajte. Ak sa doska zaplní bez víťaznej čiary, hra sa skončí remízou.
-
-### Ovládanie
-
-V úvodnej ponuke možnosti meníte šípkami na obrazovke alebo klávesmi **← / →** a medzi krokmi pokračujete klávesom **Enter**. Počas hry kliknutím na voľné políčko urobíte ťah. Ikona zvuku mení nastavenie zvuku a tlačidlo obnovenia otvorí novú hru.
-
-### Pomoc
-
-Ak sa hra nespustí, skontrolujte, či sú nainštalované Python a Pygame a či spúšťate `main.py` z priečinka projektu. Návody vyššie obsahujú príkazy na inštaláciu.
+The source code is published under the [MIT License](LICENSE). Preserve the copyright and license notice when adapting or redistributing it.
